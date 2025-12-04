@@ -16,10 +16,11 @@ exports.config = {
       {
         "lt:options": {
           deviceName: ".*",
-          name: "android_ltOptions",
+          // name: "android_ltOptions",
           isRealMobile: true,
-          app: process.env.LT_APP_ID||"lt://proverbial-android",
+          app: process.env.LT_APP_ID||"lt://APP1016032111760693965341492",
           platformName: "Android",
+          w3c: true,
           enableCustomTranslation: true,
         }
       },
